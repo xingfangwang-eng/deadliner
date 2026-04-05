@@ -26,16 +26,24 @@ export async function GET(request: NextRequest) {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Home page -->
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>https://deadliner.wangdadi.xyz</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   
+  <!-- Solutions page -->
+  <url>
+    <loc>https://deadliner.wangdadi.xyz/solutions</loc>
+    <lastmod>2026-04-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
   <!-- Generated pages -->
   ${keywords.slice(0, 100).map(keyword => `
   <url>
-    <loc>http://localhost:3000/${keyword.slug}</loc>
+    <loc>https://deadliner.wangdadi.xyz/${keyword.slug}</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
