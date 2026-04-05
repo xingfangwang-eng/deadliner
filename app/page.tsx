@@ -281,7 +281,29 @@ export default function Home() {
           </div>
         </main>
 
-        <footer className="w-full text-center mt-12 text-sm text-slate-400">
+        {/* Quick Access 区域 */}
+        <div className="w-full max-w-5xl mt-16 mb-12">
+          <h2 className="text-sm font-semibold text-slate-500 mb-6 text-center">Quick Access</h2>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <a href="/trello-too-complicated-for-simple-tasks" className="text-xs text-slate-400 hover:text-white transition-colors">Trello Alternative</a>
+            <a href="/scary-deadline-timer-procrastination" className="text-xs text-slate-400 hover:text-white transition-colors">Procrastination Fix</a>
+            <a href="/minimalist-task-countdown-no-login" className="text-xs text-slate-400 hover:text-white transition-colors">No Login Required</a>
+            <a href="/big-red-countdown-freelance-deadlines" className="text-xs text-slate-400 hover:text-white transition-colors">Freelance Deadlines</a>
+            <a href="/adhd-friendly-task-timer-reddit" className="text-xs text-slate-400 hover:text-white transition-colors">ADHD Friendly</a>
+            <a href="/stop-procrastination-app-that-works" className="text-xs text-slate-400 hover:text-white transition-colors">Anti-Procrastination</a>
+            <a href="/task-management-for-haters" className="text-xs text-slate-400 hover:text-white transition-colors">Task Management Haters</a>
+            <a href="/stop-overthinking-start-doing-tool" className="text-xs text-slate-400 hover:text-white transition-colors">Stop Overthinking</a>
+            <a href="/freelance-panic-button-app" className="text-xs text-slate-400 hover:text-white transition-colors">Panic Button</a>
+            <a href="/visualize-time-passing-tasks" className="text-xs text-slate-400 hover:text-white transition-colors">Visualize Time</a>
+            <a href="/track-multiple-client-deadlines-simple" className="text-xs text-slate-400 hover:text-white transition-colors">Multiple Clients</a>
+            <a href="/do-the-damn-work-app" className="text-xs text-slate-400 hover:text-white transition-colors">Do The Work</a>
+            <a href="/productivity-app-without-gamification" className="text-xs text-slate-400 hover:text-white transition-colors">No Gamification</a>
+            <a href="/track-daily-deadlines-solo-app" className="text-xs text-slate-400 hover:text-white transition-colors">Daily Deadlines</a>
+            <a href="/no-subscription-project-management" className="text-xs text-slate-400 hover:text-white transition-colors">No Subscription</a>
+          </div>
+        </div>
+
+        <footer className="w-full text-center mt-8 text-sm text-slate-400">
           <p>Deadliner © 2026</p>
         </footer>
       </div>
