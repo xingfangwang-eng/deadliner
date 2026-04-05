@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\solutions\\\\page.tsx -> ../../data/deadliner_keywords.json\":{\"id\":\"app\\\\solutions\\\\page.tsx -> ../../data/deadliner_keywords.json\",\"files\":[\"static/chunks/_app-pages-browser_data_deadliner_keywords_json.js\"]}}"

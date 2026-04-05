@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #6366f1;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* 自定义样式 */
+@layer components {
+  .border-primary {
+    border-left-color: var(--primary);
+  }
+  
+  .text-primary {
+    color: var(--primary);
+  }
+  
+  .bg-primary {
+    background-color: var(--primary);
+  }
+  
+  .focus:ring-primary {
+    --tw-ring-color: var(--primary);
+  }
+}
