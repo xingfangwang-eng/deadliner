@@ -16,6 +16,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en-US">
+      <head>
+        {/* Google Search HTML 验证标签 */}
+        <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" />
+      </head>
       <body className={inter.className}>
         {children}
       </body>
